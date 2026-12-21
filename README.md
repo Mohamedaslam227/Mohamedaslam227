@@ -26,7 +26,7 @@ At work I'm on two things right now:
 
 ### Get in touch
 
-Happy to talk about backend systems, IoT, agents, or anything above. Find me on [LinkedIn](https://linkedin.com/in/mohamed-aslam) or email mhd.aslamwork@gmail.com.
+Happy to talk about backend systems, IoT, agents, or anything above. Find me on [LinkedIn](https://www.linkedin.com/in/mohamed-aslam-ab4659222/) or email mhd.aslamwork@gmail.com.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamedaslam227/Mohamedaslam227/output/github-contribution-grid-snake-dark.svg" />
