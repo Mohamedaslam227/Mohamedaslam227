@@ -28,4 +28,7 @@ At work I'm on two things right now:
 
 Happy to talk about backend systems, IoT, agents, or anything above. Find me on [LinkedIn](https://linkedin.com/in/mohamed-aslam) or email mhd.aslamwork@gmail.com.
 
-<img src="https://raw.githubusercontent.com/Mohamedaslam227/Mohamedaslam227/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mohamedaslam227/Mohamedaslam227/output/github-contribution-grid-snake-dark.svg" />
+  <img src="https://raw.githubusercontent.com/Mohamedaslam227/Mohamedaslam227/output/github-contribution-grid-snake.svg" width="100%" alt="Snake eating my contribution graph" />
+</picture>
