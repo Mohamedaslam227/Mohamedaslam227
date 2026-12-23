@@ -11,11 +11,7 @@ At work I'm on two things right now:
 
 **[PcapIQ](https://github.com/Mohamedaslam227/PCAP-MCP-Server)**: an MCP server that lets Claude, Copilot or Cursor read Wi-Fi and network captures through TShark. Every finding comes with a Wireshark filter and frame numbers, so you can check what the AI tells you instead of trusting it.
 
-**[Agentic-Logs-Analyzer](https://github.com/Mohamedaslam227/Agentic-Logs-Analyzer)**: a Go service watches a Kubernetes cluster for CPU spikes, OOM kills and crashes, then hands each incident to a LangGraph agent that investigates through the Kubernetes API before deciding what to do. It runs on a small Qwen model through Ollama.
-
-**[Local-RAG-API-System](https://github.com/Mohamedaslam227/Local-RAG-API-System)**: upload PDFs, docs or CSVs and ask questions about them. FastAPI, LangChain and FAISS, all on CPU, and nothing leaves your machine.
-
-**[YOLO-ASCA](https://github.com/Mohamedaslam227/Safety-Management-In-Construction-By-Semantic-Matching-Using-YOLO-ASCA)**: checks construction-site video for safety violations. YOLO finds the workers and their gear, then a BiGRU model matches that against written safety rules. 92% accuracy, [published at IEEE WISPNET 2024](https://ieeexplore.ieee.org/document/11005349).
+**[YOLO-ASCA](https://ieeexplore.ieee.org/document/11005349)**: checks construction-site video for safety violations. YOLO finds the workers and their gear, then a BiGRU model matches that against written safety rules. 92% accuracy, published at IEEE WISPNET 2024.
 
 ### What I work with
 
