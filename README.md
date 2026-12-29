@@ -9,6 +9,8 @@ At work I'm on two things right now:
 
 ### Side projects
 
+**[uhoh](https://github.com/Mohamedaslam227/uhoh)**: a terminal tool in Go that shows what's broken in your Kubernetes clusters, in plain words. It makes logs readable, opens the Postgres and Redis servers running inside, and shows you every change before it happens. Free, for Linux and Mac. Run `uhoh -demo` to try it without a cluster.
+
 **[PcapIQ](https://github.com/Mohamedaslam227/PCAP-MCP-Server)**: an MCP server that lets Claude, Copilot or Cursor read Wi-Fi and network captures through TShark. Every finding comes with a Wireshark filter and frame numbers, so you can check what the AI tells you instead of trusting it.
 
 **[YOLO-ASCA](https://ieeexplore.ieee.org/document/11005349)**: checks construction-site video for safety violations. YOLO finds the workers and their gear, then a BiGRU model matches that against written safety rules. 92% accuracy, published at IEEE WISPNET 2024.
